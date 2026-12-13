@@ -1,0 +1,31 @@
+# Simulación en Wokwi — Alarma Visual de Temperatura (RP2350 / Pico 2)
+
+Este directorio contiene los archivos necesarios para reproducir y verificar la simulación del sistema de monitoreo de temperatura con histéresis en **Wokwi** utilizando una placa **Raspberry Pi Pico 2 (RP2350)**.
+
+## Contenido del paquete (`.zip`)
+Al descomprimir el archivo `.zip`, encontrarás:
+sketch.ino: Código fuente en C++ (entorno Arduino-Pico) 
+diagram.json (o archivo .json del proyecto): Definición de la placa, componentes y conexiones del circuito en Wokwi.
+
+
+---
+
+## Instrucciones para ejecutar la simulación en Wokwi
+
+1. **Descomprimir el `.zip`**
+   Extrae los archivos `.ino` y `.json` en una carpeta local de tu equipo.
+
+2. **Abrir un proyecto de Raspberry Pi Pico 2 en Wokwi**
+   * Ingresa a [wokwi.com](https://wokwi.com/) e inicia un nuevo proyecto para **Raspberry Pi Pico 2** (o abre un proyecto existente).
+
+3. **Pegar el código (`.ino`)**
+   * Abre el archivo `.ino` extraído con un editor de texto (por ejemplo, Bloc de notas o VS Code).
+   * Copia todo su contenido y pégalo en la pestaña de código principal del editor de Wokwi (reemplazando el código por defecto).
+
+4. **Pegar el circuito (`.json`)**
+   * Abre el archivo `.json` extraído (`diagram.json`) con un editor de texto.
+   * Copia todo su contenido JSON.
+   * En Wokwi, abre la pestaña **`diagram.json`** (si no está visible, haz clic en el ícono `+` o en la pestaña correspondiente junto al editor de código), selecciona todo su contenido y pégalo.
+   * *Verificación:* El lienzo visual de Wokwi debe actualizarse mostrando la Pico 2 y los componentes cableados según el diagrama.
+
+5. **Iniciar y probar la simulación**

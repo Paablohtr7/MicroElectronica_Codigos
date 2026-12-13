@@ -1,0 +1,56 @@
+{
+  "version": 1,
+  "author": "Grupo 3 - Microelectronica",
+  "editor": "wokwi",
+  "parts": [
+    { "type": "board-pi-pico-2", "id": "pico", "top": 15.95, "left": 61.15, "attrs": {} },
+    {
+      "type": "wokwi-potentiometer",
+      "id": "pot",
+      "top": -48.2,
+      "left": 261.3,
+      "rotate": 90,
+      "attrs": { "value": "155" }
+    },
+    {
+      "type": "wokwi-led",
+      "id": "ledV",
+      "top": 51.8,
+      "left": 395.2,
+      "attrs": { "color": "green", "label": "NORMAL", "flip": "" }
+    },
+    {
+      "type": "wokwi-led",
+      "id": "ledR",
+      "top": 190,
+      "left": 400,
+      "attrs": { "color": "red", "label": "ALERTA" }
+    },
+    {
+      "type": "wokwi-resistor",
+      "id": "rV",
+      "top": 186.35,
+      "left": 307.2,
+      "attrs": { "value": "330" }
+    },
+    {
+      "type": "wokwi-resistor",
+      "id": "rR",
+      "top": 253.55,
+      "left": 307.2,
+      "attrs": { "value": "330" }
+    }
+  ],
+  "connections": [
+    [ "pot:SIG", "pico:GP26", "blue", [ "h-86.4", "v38.4", "v99.65" ] ],
+    [ "pot:VCC", "pico:3V3", "red", [ "h-19.2", "v-0.8", "h-38.4", "v80.85" ] ],
+    [ "pot:GND", "pico:GND.7", "black", [ "h-115.2", "v134.4", "h-30.26" ] ],
+    [ "pico:GP14", "rV:1", "green", [] ],
+    [ "rV:2", "ledV:A", "green", [] ],
+    [ "ledV:C", "pico:GND.6", "black", [ "v61.6", "h-242.2", "v-5.55" ] ],
+    [ "pico:GP15", "rR:1", "red", [ "v43.99", "h243.95" ] ],
+    [ "rR:2", "ledR:A", "red", [] ],
+    [ "ledR:C", "pico:GND.5", "black", [] ]
+  ],
+  "dependencies": {}
+}
