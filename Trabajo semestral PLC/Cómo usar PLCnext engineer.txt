@@ -1,0 +1,13 @@
+El PLC se debe simular con el código PROJECT1_MicroELN_simulacion
+
+Basta con abrir el código y esperar a que el programa abra el código solo
+
+En caso de solicitarles credenciales deben usar:
+- User: admin
+- Password: plcnext
+
+En el entorno apretan F5 y esperan al mensaje de que se ejecutó correctamente
+
+Luego al ir a la pantalla del código, apretan una flecha que aparecerá que los llevará al entorno para probar la simulación
+
+Para probar cada valor deben dar doble click a la variable, apretar true o false y luego apretan un lápiz que aparece para establecer ese valor de verdad.
